@@ -1,0 +1,14 @@
+ZINNIA / TRESSZARA STORE - DEPLOY IN 5 MINUTES
+
+1. Upload everything in this folder to a new PRIVATE GitHub repo
+   (select all files inside the folder and drag them in).
+2. On netlify.com: Add new project > Import from GitHub > pick the repo.
+   Build command: npm run build     Publish directory: dist
+3. Add 3 Environment Variables (copy values from your own .env / .env.local):
+      VITE_SUPABASE_URL
+      VITE_SUPABASE_ANON_KEY
+      VITE_ADMIN_EMAILS
+4. Deploy. If you change a variable later, trigger a new deploy.
+
+If the site shows "Store setup incomplete", a variable is missing.
+NEVER put the Supabase service_role key anywhere in this project.

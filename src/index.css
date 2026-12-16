@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream-50 text-ink-800 font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .container-wide {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+  .container-narrow {
+    @apply mx-auto w-full max-w-5xl px-5 sm:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-ink-800 px-8 py-3.5 text-sm font-medium uppercase tracking-widest2 text-cream-50 transition-all duration-300 hover:bg-ink-900 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-ink-800 px-8 py-3.5 text-sm font-medium uppercase tracking-widest2 text-ink-800 transition-all duration-300 hover:bg-ink-800 hover:text-cream-50;
+  }
+  .input-field {
+    @apply w-full border border-cream-300 bg-cream-50 px-4 py-3 text-sm text-ink-800 placeholder:text-ink-700/40 focus:border-clay-500 focus:outline-none focus:ring-1 focus:ring-clay-500 transition-colors;
+  }
+  .label-text {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-widest2 text-ink-700;
+  }
+  .section-eyebrow {
+    @apply text-xs uppercase tracking-widest2 text-clay-600;
+  }
+  .section-title {
+    @apply font-serif text-3xl sm:text-4xl text-ink-900;
+  }
+  .price-text {
+    @apply font-sans text-sm text-ink-800;
+  }
+}
