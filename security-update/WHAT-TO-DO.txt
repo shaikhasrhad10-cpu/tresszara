@@ -1,0 +1,5 @@
+Upload these into your GitHub repo (Add file > Upload files):
+ 1. public/_headers      -> put inside the "public" folder
+ 2. package-lock.json    -> top level (replace the old one)
+Netlify will redeploy by itself. Then open your site and check it still loads.
+If the site looks broken after, delete public/_headers from GitHub and it goes back.
